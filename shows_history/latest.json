@@ -1107,6 +1107,15 @@
     "cancelled": false
   },
   {
+    "id": "p121",
+    "date": "2026-12-19",
+    "title": "越剧《春香传》",
+    "venue": "杭州·蝴蝶剧场",
+    "price": "¥180-8888",
+    "is_star": false,
+    "cancelled": false
+  },
+  {
     "id": "p110",
     "date": "2026-12-21",
     "title": "越剧《御史来也》",
