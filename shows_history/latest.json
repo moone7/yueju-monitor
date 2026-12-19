@@ -1276,5 +1276,23 @@
     "price": "¥280/380",
     "is_star": false,
     "cancelled": false
+  },
+  {
+    "id": "p131",
+    "date": "2027-03-06",
+    "title": "越剧《梁山伯与祝英台》",
+    "venue": "上海保利云间剧院",
+    "price": "¥80-280",
+    "is_star": false,
+    "cancelled": false
+  },
+  {
+    "id": "p132",
+    "date": "2027-03-07",
+    "title": "越剧《碧玉簪》",
+    "venue": "上海保利云间剧院",
+    "price": "¥80-280",
+    "is_star": false,
+    "cancelled": false
   }
 ]
