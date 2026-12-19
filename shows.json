@@ -2,10 +2,10 @@
   "metadata": {
     "report_date": "auto",
     "data_updated": "auto",
-    "total_shows": 142,
+    "total_shows": 144,
     "star_shows": 11,
     "cities": 22,
-    "scraped_at": "2026-12-19T05:55:26.100303",
+    "scraped_at": "2026-12-19T16:36:48.412535",
     "sources": [
       "df962388",
       "wiki66",
@@ -1865,6 +1865,32 @@
       "cast": "李旭丹（香玉/绛雪）、王婉娜（黄生）",
       "troupe": "李旭丹个人独立出品（上海越剧院·宛平剧院×长江剧场）",
       "price": "¥280/380",
+      "is_star": false
+    },
+    {
+      "id": "p131",
+      "date": "2027-03-06",
+      "time": "14:30",
+      "title": "越剧《梁山伯与祝英台》",
+      "subtitle": "",
+      "venue": "上海保利云间剧院",
+      "city": "上海",
+      "cast": "",
+      "troupe": "上海越剧院",
+      "price": "¥80-280",
+      "is_star": false
+    },
+    {
+      "id": "p132",
+      "date": "2027-03-07",
+      "time": "14:30",
+      "title": "越剧《碧玉簪》",
+      "subtitle": "",
+      "venue": "上海保利云间剧院",
+      "city": "上海",
+      "cast": "",
+      "troupe": "上海越剧院",
+      "price": "¥80-280",
       "is_star": false
     }
   ]

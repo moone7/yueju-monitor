@@ -1175,8 +1175,8 @@
 <div class="cal-tooltip" id="cal-tooltip"></div>
 <!-- ===== STATS ===== -->
 <div class="stats-bar">
-<div class="stat" data-num="17">
-<div class="stat-num">17</div>
+<div class="stat" data-num="19">
+<div class="stat-num">19</div>
 <div class="stat-label">近期演出场次</div>
 </div>
 <div class="stat" data-num="0">
@@ -1206,8 +1206,8 @@
         · 豫园·海上梨园（豫园商城文昌路10号和丰楼4楼）《牡丹亭》已上演<br/>
       <br/>
       <strong>🆕 新上线 / 开票 2 场</strong>（对比昨日）：<br/>
-        · 《上海越剧院 越剧《红楼梦》2026.12.26 · 上海》（12月21日）<br/>
-        · 《2026年中国小剧场戏曲展演——越剧《清·照》2026.12.29 · 上海》（12月21日）<br/>
+        · 上海《梁山伯与祝英台》（3月6日） — ¥80-280<br/>
+        · 上海《碧玉簪》（3月7日） — ¥80-280<br/>
       <br/>
     </div>
 </div>
@@ -1699,6 +1699,47 @@
 
 </div>
 </div>
+<div class="date-divider">3 月</div>
+<div class="perf-grid">
+<div class="perf-card" data-date="2027-03-06" data-id="p131" data-time="14:30" data-title="越剧《梁山伯与祝英台》" data-venue="上海保利云间剧院">
+<div class="perf-info">
+<div class="perf-title">越剧《梁山伯与祝英台》 <em></em></div>
+<div class="perf-meta">
+<span><span class="meta-icon">📅</span>3月6日（周六）14:30</span>
+<span><span class="meta-icon">📍</span>上海保利云间剧院</span>
+<span><span class="meta-icon">🏙️</span>上海</span>
+</div>
+<div class="perf-cast">
+<strong>主演：</strong><br/>
+<strong>演出单位：</strong>上海越剧院
+        </div>
+</div>
+<div class="perf-side">
+<span class="tag tag-on-sale">售票中</span>
+<button class="buy-btn" onclick="toggleBought(this)"><span class="btn-icon">🎟️</span><span class="btn-text">标记已购</span></button>
+<div class="perf-price">¥80-280</div></div>
+
+</div>
+<div class="perf-card" data-date="2027-03-07" data-id="p132" data-time="14:30" data-title="越剧《碧玉簪》" data-venue="上海保利云间剧院">
+<div class="perf-info">
+<div class="perf-title">越剧《碧玉簪》 <em></em></div>
+<div class="perf-meta">
+<span><span class="meta-icon">📅</span>3月7日（周日）14:30</span>
+<span><span class="meta-icon">📍</span>上海保利云间剧院</span>
+<span><span class="meta-icon">🏙️</span>上海</span>
+</div>
+<div class="perf-cast">
+<strong>主演：</strong><br/>
+<strong>演出单位：</strong>上海越剧院
+        </div>
+</div>
+<div class="perf-side">
+<span class="tag tag-on-sale">售票中</span>
+<button class="buy-btn" onclick="toggleBought(this)"><span class="btn-icon">🎟️</span><span class="btn-text">标记已购</span></button>
+<div class="perf-price">¥80-280</div></div>
+
+</div>
+</div>
   <!-- ===== 📌 备注 ===== -->
   <h2 class="section-title"><span class="section-icon">📌</span> 备注信息</h2>
   <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px 24px;font-size:14px;color:var(--text-muted);line-height:2;">
@@ -1728,7 +1769,7 @@
 <span>🎓 北京大学</span>
 </div>
 <p>报告由 WorkBuddy 自动化生成 · 监控范围：上海越剧院全域演出（不限城市）+ 大麦网 + 东方演出网 + 各大剧场官方渠道</p>
-<p style="margin-top:6px;">数据截至 2026-12-19 05:55 GMT+8 · 票价/余票以官方购票页面实时显示为准</p>
+<p style="margin-top:6px;">数据截至 2026-12-19 16:36 GMT+8 · 票价/余票以官方购票页面实时显示为准</p>
 </div>
 </div>
 <script>
@@ -1844,6 +1885,8 @@ const PERF_DATES = {
   "2027-01-26": ["p128"],
   "2027-02-13": ["p129"],
   "2027-02-14": ["p130"],
+  "2027-03-06": ["p131"],
+  "2027-03-07": ["p132"],
 };
 
 const STAR_IDS = new Set(["lzy-01", "lzy-02", "lzy-03", "lzy-04", "lzy-09", "lzy-10", "lzy-05", "lzy-06", "lzy-07", "lzy-08", "lzy-11"]);
@@ -3782,6 +3825,34 @@ const CAL_SHOWS = {
     "isCancelled": false,
     "group": "二",
     "fp": "fyyxbbr"
+  },
+  "p131": {
+    "date": "2027-03-06",
+    "title": "越剧《梁山伯与祝英台》",
+    "venue": "上海保利云间剧院",
+    "time": "14:30",
+    "price": "¥80-280",
+    "cast": "",
+    "isStar": false,
+    "isEvent": false,
+    "eventType": "",
+    "isCancelled": false,
+    "group": "",
+    "fp": "fmim4bm"
+  },
+  "p132": {
+    "date": "2027-03-07",
+    "title": "越剧《碧玉簪》",
+    "venue": "上海保利云间剧院",
+    "time": "14:30",
+    "price": "¥80-280",
+    "cast": "",
+    "isStar": false,
+    "isEvent": false,
+    "eventType": "",
+    "isCancelled": false,
+    "group": "",
+    "fp": "f6fg654"
   }
 };
 
