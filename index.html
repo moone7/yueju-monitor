@@ -1175,8 +1175,8 @@
 <div class="cal-tooltip" id="cal-tooltip"></div>
 <!-- ===== STATS ===== -->
 <div class="stats-bar">
-<div class="stat" data-num="16">
-<div class="stat-num">16</div>
+<div class="stat" data-num="18">
+<div class="stat-num">18</div>
 <div class="stat-label">近期演出场次</div>
 </div>
 <div class="stat" data-num="0">
@@ -1198,11 +1198,18 @@
 <span class="alert-icon">🆕</span> 今日新动态
     </div>
 <div class="alert-body">
+      <strong>🔔 本次数据更新：新增 2 场</strong><br/><br/>
       <strong>⏰ 明日开演</strong>（2026-12-21）：<br/>
+        · 《上海越剧院 越剧《红楼梦》2026.12.26 · 上海》<br/>
+        · 《2026年中国小剧场戏曲展演——越剧《清·照》2026.12.29 · 上海》<br/>
         · 上海宛平剧院·小剧场《御史来也》<br/>
       <br/>
       <strong>✅ 昨日演出</strong>（2026-12-19）：<br/>
         · 杭州·蝴蝶剧场《春香传》已上演<br/>
+      <br/>
+      <strong>🆕 新上线 / 开票 2 场</strong>（对比昨日）：<br/>
+        · 《上海越剧院 越剧《红楼梦》2026.12.26 · 上海》（12月21日）<br/>
+        · 《2026年中国小剧场戏曲展演——越剧《清·照》2026.12.29 · 上海》（12月21日）<br/>
       <br/>
     </div>
 </div>
@@ -1342,6 +1349,44 @@
 <span class="tag tag-done">✅ 已演</span>
 <button class="buy-btn" onclick="toggleBought(this)"><span class="btn-icon">🎟️</span><span class="btn-text">标记已购</span></button>
 <div class="perf-price">¥180-8888</div></div>
+
+</div>
+<div class="perf-card tomorrow" data-date="2026-12-21" data-id="auto-d61ca266" data-time="" data-title="上海越剧院 越剧《红楼梦》2026.12.26 · 上海" data-venue="">
+<div class="perf-info">
+<div class="perf-title">上海越剧院 越剧《红楼梦》2026.12.26 · 上海 <em></em></div>
+<div class="perf-meta">
+<span><span class="meta-icon">📅</span>12月21日（周一）</span>
+<span><span class="meta-icon">📍</span></span>
+</div>
+<div class="perf-cast">
+<strong>主演：</strong><br/>
+<strong>演出单位：</strong>上海越剧院
+        </div>
+</div>
+<div class="perf-side">
+<span class="tag tag-urgent">🔥 明日开演</span>
+<span class="tag tag-on-sale">售票中</span>
+<button class="buy-btn" onclick="toggleBought(this)"><span class="btn-icon">🎟️</span><span class="btn-text">标记已购</span></button>
+<div class="perf-price"></div></div>
+
+</div>
+<div class="perf-card tomorrow" data-date="2026-12-21" data-id="auto-c89850df" data-time="" data-title="2026年中国小剧场戏曲展演——越剧《清·照》2026.12.29 · 上海" data-venue="">
+<div class="perf-info">
+<div class="perf-title">2026年中国小剧场戏曲展演——越剧《清·照》2026.12.29 · 上海 <em></em></div>
+<div class="perf-meta">
+<span><span class="meta-icon">📅</span>12月21日（周一）</span>
+<span><span class="meta-icon">📍</span></span>
+</div>
+<div class="perf-cast">
+<strong>主演：</strong><br/>
+<strong>演出单位：</strong>上海越剧院
+        </div>
+</div>
+<div class="perf-side">
+<span class="tag tag-urgent">🔥 明日开演</span>
+<span class="tag tag-on-sale">售票中</span>
+<button class="buy-btn" onclick="toggleBought(this)"><span class="btn-icon">🎟️</span><span class="btn-text">标记已购</span></button>
+<div class="perf-price"></div></div>
 
 </div>
 <div class="perf-card tomorrow" data-date="2026-12-21" data-id="p110" data-time="19:15" data-title="越剧《御史来也》" data-venue="上海宛平剧院·小剧场">
@@ -1688,7 +1733,7 @@
 <span>🎓 北京大学</span>
 </div>
 <p>报告由 WorkBuddy 自动化生成 · 监控范围：上海越剧院全域演出（不限城市）+ 大麦网 + 东方演出网 + 各大剧场官方渠道</p>
-<p style="margin-top:6px;">数据截至 2026-12-20 05:54 GMT+8 · 票价/余票以官方购票页面实时显示为准</p>
+<p style="margin-top:6px;">数据截至 2026-12-20 17:36 GMT+8 · 票价/余票以官方购票页面实时显示为准</p>
 </div>
 </div>
 <script>
@@ -1790,7 +1835,7 @@ const PERF_DATES = {
   "2026-12-17": ["p124"],
   "2026-12-18": ["p122"],
   "2026-12-19": ["p121"],
-  "2026-12-21": ["p110"],
+  "2026-12-21": ["auto-d61ca266", "auto-c89850df", "p110"],
   "2026-12-25": ["p123"],
   "2026-12-26": ["p111"],
   "2026-12-27": ["p112"],
@@ -3520,6 +3565,34 @@ const CAL_SHOWS = {
     "isCancelled": false,
     "group": "二",
     "fp": "flnd5qw"
+  },
+  "auto-d61ca266": {
+    "date": "2026-12-21",
+    "title": "上海越剧院 越剧《红楼梦》2026.12.26 · 上海",
+    "venue": "",
+    "time": "",
+    "price": "",
+    "cast": "",
+    "isStar": false,
+    "isEvent": false,
+    "eventType": "",
+    "isCancelled": false,
+    "group": "",
+    "fp": "fnmwmzx"
+  },
+  "auto-c89850df": {
+    "date": "2026-12-21",
+    "title": "2026年中国小剧场戏曲展演——越剧《清·照》2026.12.29 · 上海",
+    "venue": "",
+    "time": "",
+    "price": "",
+    "cast": "",
+    "isStar": false,
+    "isEvent": false,
+    "eventType": "",
+    "isCancelled": false,
+    "group": "",
+    "fp": "fllej0t"
   },
   "p110": {
     "date": "2026-12-21",

@@ -2,10 +2,10 @@
   "metadata": {
     "report_date": "auto",
     "data_updated": "auto",
-    "total_shows": 142,
+    "total_shows": 144,
     "star_shows": 11,
     "cities": 22,
-    "scraped_at": "2026-12-20T05:54:51.034707",
+    "scraped_at": "2026-12-20T17:36:48.002940",
     "sources": [
       "df962388",
       "wiki66",
@@ -1657,6 +1657,32 @@
       "cast": "王志萍（春香）、李旭丹（春香）、陈栏芳（春香）、杨婷娜（李梦龙）、王婉娜（李梦龙）",
       "troupe": "上海越剧院红楼团",
       "price": "¥180-8888",
+      "is_star": false
+    },
+    {
+      "id": "auto-d61ca266",
+      "date": "2026-12-21",
+      "time": "",
+      "title": "上海越剧院 越剧《红楼梦》2026.12.26 · 上海",
+      "subtitle": "",
+      "venue": "",
+      "city": "",
+      "cast": "",
+      "troupe": "上海越剧院",
+      "price": "",
+      "is_star": false
+    },
+    {
+      "id": "auto-c89850df",
+      "date": "2026-12-21",
+      "time": "",
+      "title": "2026年中国小剧场戏曲展演——越剧《清·照》2026.12.29 · 上海",
+      "subtitle": "",
+      "venue": "",
+      "city": "",
+      "cast": "",
+      "troupe": "上海越剧院",
+      "price": "",
       "is_star": false
     },
     {
